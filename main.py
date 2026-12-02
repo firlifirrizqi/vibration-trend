@@ -50,7 +50,7 @@ def be(t,y,nb):
 def br(t,i):
  if i<=0:return t[0]
  if i>=len(t):return t[-1]
- return (t[i-1]+t[i])/2
+ return (t[i-1]+t[i])*.5
 def cf(t,v):
  n=len(t);y=[math.log10(x) for x in v];a=sa(t,y);ta=[t[i] for i in a];ya=[y[i] for i in a];z=len(ta)
  if z<15 or ta[-1]-ta[0]<14 or m(ya)<-.8:return E,None
